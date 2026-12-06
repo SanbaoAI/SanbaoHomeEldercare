@@ -1,0 +1,8 @@
+/dist/
+__pycache__/
+.DS_Store
+.env*
+.codebuddy/
+.workbuddy/
+*.key
+*.pem

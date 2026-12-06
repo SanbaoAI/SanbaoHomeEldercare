@@ -1,0 +1,11 @@
+{
+  "name": "sanbao-eldercare",
+  "owner": { "name": "SanbaoAI" },
+  "plugins": [
+    {
+      "name": "sanbao-home-eldercare",
+      "source": "./",
+      "description": "中国居家养老商业可行性 Agent 与 Skill"
+    }
+  ]
+}

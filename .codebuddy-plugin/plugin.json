@@ -1,0 +1,7 @@
+{
+  "name": "sanbao-home-eldercare",
+  "version": "0.1.0",
+  "description": "中国居家养老商业研究，比较海外照护机制，筛选可收费服务并给出试点判断。",
+  "author": { "name": "SanbaoAI" },
+  "license": "Apache-2.0"
+}
